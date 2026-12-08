@@ -1,4 +1,4 @@
-## Clevo
+## Clevo iGPU Unlock
 igpu-clock.py - set the Intel iGPU maximum clock (RP0 State Limit).
 
 Writes bits[7:0] of MCHBAR+0x5994 (RP_STATE_LIMITS), in 50 MHz units:
